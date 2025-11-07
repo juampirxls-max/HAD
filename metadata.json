@@ -1,0 +1,5 @@
+{
+  "name": "Historias Argentinas Diarias",
+  "description": "Una aplicación web que narra una breve historia de la historia argentina cada día, incluyendo perspectivas revisionistas. Ofrece la historia en formato de texto y con una opción de narración de audio con acento argentino.",
+  "requestFramePermissions": []
+}
